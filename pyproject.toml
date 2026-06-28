@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "runegrid"
+version = "1.0.0"
+description = "RuneGrid Universal Trust Infrastructure — Python SDK"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "SetApart Labs", email = "sarat@setapartinc.ai"}]
+keywords = ["trust", "verification", "credentials", "runegrid"]
+requires-python = ">=3.9"
+dependencies = ["httpx>=0.27.0"]
+
+[project.urls]
+Homepage = "https://runegrid.ai"
+Documentation = "https://api.runegrid.ai/docs"
+Repository = "https://github.com/setapart-design/runegrid-python-sdk"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["runegrid*"]
